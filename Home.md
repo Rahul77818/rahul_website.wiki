@@ -1,2 +1,10 @@
 Welcome to the rahul_website wiki!
-This is my webssite learing experiance with github.
+<!DOCTYPE html>
+<html>
+<head>
+<title>rahul_website
+</title>
+</head>
+<body>
+</body>
+</html>
